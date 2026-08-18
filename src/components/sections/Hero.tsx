@@ -6,7 +6,7 @@ import Container from "../layout/Container";
 import { FaGithub, FaLinkedin, FaReact } from "react-icons/fa";
 import { SiGo, SiLaravel } from "react-icons/si";
 import { Folder, Briefcase, Code2 } from "lucide-react";
-import profilePlaceholder from "../../assets/profile-placeholder.png";
+import profilePlaceholder from "../../assets/profile-placeholder.webp";
 
 export default function Hero() {
   return (
@@ -141,6 +141,11 @@ export default function Hero() {
                   src={profilePlaceholder}
                   alt="Profile"
                   className="h-full w-full object-contain"
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
+                  width="800"
+                  height="1132"
                 />
 
                 <div className="absolute bottom-24 left-4 rounded-xl border-4 border-black bg-sky-400 px-5 py-3 font-bold shadow-[5px_5px_0_black]">
