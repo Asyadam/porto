@@ -25,7 +25,7 @@ export default function About() {
                 <div className="space-y-3">
                   <div className="text-4xl">{item.emoji}</div>
 
-                  <h3 className="text-2xl font-bold dark:text-white">
+                  <h3 className="text-2xl font-bold text-black dark:text-white">
                     {item.title}
                   </h3>
 

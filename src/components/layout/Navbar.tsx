@@ -26,15 +26,15 @@ export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <header className="sticky top-0 z-50 pt-6">
+    <header className="sticky top-0 z-50 pt-3 lg:pt-4">
       <Container>
-        <nav className="rounded-2xl border-4 border-black bg-white px-6 py-4 shadow-[8px_8px_0_black] dark:bg-neutral-900">
+        <nav className="rounded-2xl border-4 border-black bg-white px-5 py-3 shadow-[6px_6px_0_black] dark:border-neutral-700 dark:bg-neutral-900 lg:px-6 lg:py-3.5 lg:shadow-[8px_8px_0_black]">
           <div className="flex items-center justify-between">
             {/* Logo */}
 
             <a
               href="#home"
-              className="font-['Space_Grotesk'] text-3xl font-black tracking-tight dark:text-white"
+              className="font-['Space_Grotesk'] text-3xl font-black tracking-tight text-black dark:text-white"
             >
               Aidil<span className="text-pink-500">.</span>
             </a>
@@ -48,10 +48,10 @@ export default function Navbar() {
                   <li key={link.href}>
                     <a
                       href={link.href}
-                      className={`rounded-lg border-2 px-3 py-1.5 transition-all duration-200 hover:-translate-y-1 dark:text-white ${
+                      className={`rounded-lg border-2 px-3 py-1.5 transition-all duration-200 hover:-translate-y-1 ${
                         isActive
-                          ? `border-black shadow-[3px_3px_0_black] ${activeBg[i]}`
-                          : `border-transparent ${link.hover}`
+                          ? `border-black text-black shadow-[3px_3px_0_black] ${activeBg[i]}`
+                          : `border-transparent text-black dark:text-white ${link.hover}`
                       }`}
                     >
                       {link.label}
@@ -70,7 +70,7 @@ export default function Navbar() {
                   theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
                 }
                 onClick={toggleTheme}
-                className="rounded-xl border-4 border-black bg-white p-2 shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-y-0 active:shadow-none dark:bg-neutral-800 dark:text-white"
+                className="rounded-xl border-4 border-black bg-white p-2 text-black shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-y-0 active:shadow-none dark:border-neutral-700 dark:bg-neutral-800 dark:text-white"
               >
                 {theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
               </button>
@@ -81,7 +81,7 @@ export default function Navbar() {
                 type="button"
                 aria-label={open ? "Close menu" : "Open menu"}
                 onClick={() => setOpen((v) => !v)}
-                className="rounded-xl border-4 border-black bg-yellow-300 p-2 shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 lg:hidden"
+                className="rounded-xl border-4 border-black bg-yellow-300 p-2 text-black shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 lg:hidden"
               >
                 {open ? <X size={22} /> : <Menu size={22} />}
               </button>
@@ -96,7 +96,7 @@ export default function Navbar() {
             }`}
           >
             <div className="min-h-0">
-              <ul className="mt-4 flex flex-col gap-2 border-t-4 border-black pt-4 font-bold">
+              <ul className="mt-4 flex flex-col gap-2 border-t-4 border-black pt-4 font-bold dark:border-neutral-700">
                 {links.map((link, i) => {
                   const isActive = activeId === link.id;
                   return (
@@ -104,10 +104,10 @@ export default function Navbar() {
                       <a
                         href={link.href}
                         onClick={() => setOpen(false)}
-                        className={`block rounded-lg border-2 px-3 py-2 transition dark:text-white ${
+                        className={`block rounded-lg border-2 px-3 py-2 transition ${
                           isActive
-                            ? `border-black shadow-[3px_3px_0_black] ${activeBg[i]}`
-                            : `border-transparent ${link.hover}`
+                            ? `border-black text-black shadow-[3px_3px_0_black] ${activeBg[i]}`
+                            : `border-transparent text-black dark:text-white ${link.hover}`
                         }`}
                       >
                         {link.label}

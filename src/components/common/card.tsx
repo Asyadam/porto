@@ -46,7 +46,7 @@ export default function Card({
       onMouseEnter={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       className={twMerge(
-        "rounded-3xl border-4 border-black bg-white p-6 shadow-[10px_10px_0_black] transition-[transform,box-shadow] duration-200 ease-out will-change-transform hover:shadow-[14px_14px_0_black]",
+        "rounded-3xl border-4 border-black bg-white p-6 shadow-[10px_10px_0_black] transition-[transform,box-shadow] duration-200 ease-out will-change-transform hover:shadow-[14px_14px_0_black] dark:border-neutral-700 dark:bg-neutral-900 dark:shadow-[10px_10px_0_rgba(0,0,0,0.8)]",
         className
       )}
       style={{ transform: `rotate(${baseRotate}deg)` }}

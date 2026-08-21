@@ -7,12 +7,7 @@ export default function SectionTitle({
 }: Props) {
   return (
     <h2
-      className="
-      text-5xl
-      font-black
-      mb-8
-      dark:text-white
-      "
+      className="mb-8 text-5xl font-black text-black dark:text-white"
     >
       {title}
     </h2>

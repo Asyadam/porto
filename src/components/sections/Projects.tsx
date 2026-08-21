@@ -43,8 +43,8 @@ export default function Projects() {
                   onClick={() => setActiveCategory(cat)}
                   className={`rounded-full border-2 px-4 py-2 text-sm font-bold transition-all duration-200 ${
                     isActive
-                      ? "border-black bg-yellow-300 shadow-[3px_3px_0_black] -translate-y-0.5"
-                      : "border-black/60 bg-white text-black hover:-translate-y-0.5 hover:shadow-[3px_3px_0_black] dark:bg-neutral-800 dark:text-white"
+                      ? "border-black bg-yellow-300 text-black shadow-[3px_3px_0_black] -translate-y-0.5"
+                      : "border-black/60 bg-white text-black hover:-translate-y-0.5 hover:shadow-[3px_3px_0_black] dark:border-neutral-700 dark:bg-neutral-800 dark:text-white"
                   }`}
                 >
                   {cat}
@@ -62,7 +62,7 @@ export default function Projects() {
                 className="flex h-full flex-col"
               >
                 <div
-                  className={`mb-4 flex h-32 items-center justify-center rounded-xl border-4 border-black ${project.color} text-4xl font-black`}
+                  className={`mb-4 flex h-32 items-center justify-center rounded-xl border-4 border-black ${project.color} text-4xl font-black text-black`}
                 >
                   {project.title
                     .split(" ")
@@ -72,7 +72,7 @@ export default function Projects() {
                     .toUpperCase()}
                 </div>
 
-                <h3 className="mb-2 text-2xl font-black dark:text-white">
+                <h3 className="mb-2 text-2xl font-black text-black dark:text-white">
                   {project.title}
                 </h3>
 
@@ -85,7 +85,7 @@ export default function Projects() {
                     <Badge
                       key={tag}
                       text={tag}
-                      className="bg-white text-sm"
+                      className="text-sm"
                     />
                   ))}
                 </div>
@@ -95,7 +95,7 @@ export default function Projects() {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 rounded-xl border-4 border-black bg-white px-4 py-2 font-bold shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-x-1 active:translate-y-1 active:shadow-none"
+                    className="flex items-center gap-2 rounded-xl border-4 border-black bg-white px-4 py-2 font-bold text-black shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-x-1 active:translate-y-1 active:shadow-none dark:border-neutral-700 dark:bg-neutral-800 dark:text-white"
                   >
                     <FaGithub size={18} />
                     Code
@@ -106,7 +106,7 @@ export default function Projects() {
                       href={project.demo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2 rounded-xl border-4 border-black bg-sky-400 px-4 py-2 font-bold shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-x-1 active:translate-y-1 active:shadow-none"
+                      className="flex items-center gap-2 rounded-xl border-4 border-black bg-sky-400 px-4 py-2 font-bold text-black shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-x-1 active:translate-y-1 active:shadow-none"
                     >
                       <FaExternalLinkAlt size={16} />
                       Demo

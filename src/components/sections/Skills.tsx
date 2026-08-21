@@ -29,7 +29,7 @@ export default function Skills() {
                 className="flex h-full flex-col"
               >
                 <div
-                  className={`mb-4 inline-flex w-fit items-center gap-2 rounded-xl border-4 border-black ${group.color} px-4 py-2 font-black shadow-[4px_4px_0_black]`}
+                  className={`mb-4 inline-flex w-fit items-center gap-2 rounded-xl border-4 border-black ${group.color} px-4 py-2 font-black text-black shadow-[4px_4px_0_black]`}
                 >
                   <span className="text-xl">{group.emoji}</span>
                   {group.category}
@@ -39,7 +39,7 @@ export default function Skills() {
                   {group.skills.map((skill) => (
                     <li
                       key={skill}
-                      className="rounded-lg border-2 border-black/80 bg-[#FFF8E7] px-3 py-2 text-sm font-bold transition-transform duration-150 hover:translate-x-1 dark:border-white/40 dark:bg-neutral-800 dark:text-white"
+                      className="rounded-lg border-2 border-black/80 bg-[#FFF8E7] px-3 py-2 text-sm font-bold text-black transition-transform duration-150 hover:translate-x-1 dark:border-neutral-700 dark:bg-neutral-800 dark:text-white"
                     >
                       {skill}
                     </li>
