@@ -61,16 +61,26 @@ export default function Projects() {
                 baseRotate={rotations[i % rotations.length]}
                 className="flex h-full flex-col"
               >
-                <div
-                  className={`mb-4 flex h-32 items-center justify-center rounded-xl border-4 border-black ${project.color} text-4xl font-black text-black`}
-                >
-                  {project.title
-                    .split(" ")
-                    .map((w) => w[0])
-                    .join("")
-                    .slice(0, 2)
-                    .toUpperCase()}
-                </div>
+                {project.image ? (
+                  <div className="mb-4 flex h-48 w-full items-center justify-center overflow-hidden rounded-xl border-4 border-black bg-white">
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
+                    />
+                  </div>
+                ) : (
+                  <div
+                    className={`mb-4 flex h-32 items-center justify-center rounded-xl border-4 border-black ${project.color} text-4xl font-black text-black`}
+                  >
+                    {project.title
+                      .split(" ")
+                      .map((w) => w[0])
+                      .join("")
+                      .slice(0, 2)
+                      .toUpperCase()}
+                  </div>
+                )}
 
                 <h3 className="mb-2 text-2xl font-black text-black dark:text-white">
                   {project.title}
@@ -91,15 +101,17 @@ export default function Projects() {
                 </div>
 
                 <div className="flex gap-3">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 rounded-xl border-4 border-black bg-white px-4 py-2 font-bold text-black shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-x-1 active:translate-y-1 active:shadow-none dark:border-neutral-700 dark:bg-neutral-800 dark:text-white"
-                  >
-                    <FaGithub size={18} />
-                    Code
-                  </a>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 rounded-xl border-4 border-black bg-white px-4 py-2 font-bold text-black shadow-[4px_4px_0_black] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0_black] active:translate-x-1 active:translate-y-1 active:shadow-none dark:border-neutral-700 dark:bg-neutral-800 dark:text-white"
+                    >
+                      <FaGithub size={18} />
+                      Code
+                    </a>
+                  )}
 
                   {project.demo && (
                     <a

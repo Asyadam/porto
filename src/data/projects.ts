@@ -1,3 +1,9 @@
+import webgisImg from "../assets/webgis.webp";
+import ticketingImg from "../assets/ticketing.webp";
+import companyImg from "../assets/company.webp";
+import sportApiImg from "../assets/sport-api.webp";
+import proyekinApiImg from "../assets/proyekin-api.webp";
+
 export interface Project {
   title: string;
   description: string;
@@ -5,13 +11,24 @@ export interface Project {
   color: string;
   github: string;
   demo?: string;
+  image?: string;
 }
 
 const projects: Project[] = [
   {
-    title: "FTGO Marketplace",
+    title: "Flood Potential WebGIS – Bengkulu Hilir Sub-Watershed",
     description:
-      "A full-stack e-commerce application built with a monolithic core service and microservices architecture. Features include authentication, product management, shopping cart, checkout, payment integration, email notifications, and shipping cost calculation.",
+      "WebGIS for flood potential mapping and peak discharge analysis using HEC-RAS",
+    tags: ["PHP", "GeoJSON", "HEC-RAS"],
+    color: "bg-blue-300",
+    image: webgisImg,
+    github: "https://github.com/Asyadam/banjir-bengkulu",
+    demo: "",
+  },
+  {
+    title: "Proyekin.id",
+    description:
+      "A backend e-commerce and marketplace microservices API built with a monolithic core service and microservices architecture. Features include authentication, product management, shopping cart, checkout, payment integration, email notifications, and shipping cost calculation.",
     tags: [
       "Golang",
       "Echo",
@@ -21,6 +38,7 @@ const projects: Project[] = [
       "Docker",
     ],
     color: "bg-pink-300",
+    image: proyekinApiImg,
     github: "https://github.com/Djarottosca/finalproject-ftgo-1",
     demo: "",
   },
@@ -37,6 +55,7 @@ const projects: Project[] = [
       "REST API",
     ],
     color: "bg-sky-300",
+    image: sportApiImg,
     github: "https://github.com/Asyadam/IndividualProjectP2",
     demo: "",
   },
@@ -53,6 +72,7 @@ const projects: Project[] = [
       "JavaScript",
     ],
     color: "bg-green-300",
+    image: ticketingImg,
     github: "https://github.com/Asyadam/service-ticket",
     demo: "",
   },
@@ -68,6 +88,7 @@ const projects: Project[] = [
       "Bootstrap",
     ],
     color: "bg-yellow-300",
+    image: companyImg,
     github: "https://github.com/Asyadam/mp-01Asyadam",
     demo: "",
   },
